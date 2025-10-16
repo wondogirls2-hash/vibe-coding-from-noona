@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAM - 필요한 것만 충분하게</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <header class="top-nav">
+        <div class="logo">IAM____</div>
+        <div class="nav-icons">
+            <div class="nav-icon profile-icon">👤</div>
+            <div class="nav-icon cart-icon">🛍️</div>
+            <div class="nav-icon menu-icon">☰</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- 배경 이미지 -->
+        <div class="background-image"></div>
+        
+        <!-- 상단 배지들 -->
+        <div class="badges">
+            <div class="badge">
+                <div class="badge-content">
+                    <div class="badge-title">건강 기능식품</div>
+                    <div class="badge-subtitle">식품의약품안전처</div>
+                </div>
+            </div>
+            <div class="badge">
+                <div class="badge-content">
+                    <div class="badge-title">GMP</div>
+                    <div class="badge-subtitle">식품의약품안전처</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 메인 텍스트 -->
+        <div class="main-text">
+            <h1>필요한 것만<br>충분하게.</h1>
+        </div>
+        
+        <!-- 버튼들 -->
+        <div class="buttons">
+            <button class="action-btn survey-btn" onclick="handleSurvey()">
+                <span class="btn-text">설문 후</span>
+                <span class="btn-subtext">추천받기</span>
+            </button>
+            <button class="action-btn select-btn" onclick="handleSelect()">
+                <span class="btn-text">영양제</span>
+                <span class="btn-subtext">직접 선택하기</span>
+            </button>
+        </div>
+        
+        <!-- 채팅 아이콘 -->
+        <div class="chat-icon" onclick="handleChat()">
+            <div class="chat-bubble">
+                <div class="headphones-icon">🎧</div>
+            </div>
+            <div class="chat-text">상담구매</div>
+        </div>
+    </div>
+
+    <!-- 하단 네비게이션 바 -->
+    <nav class="bottom-nav">
+        <div class="nav-item active" onclick="navigateTo('home')">
+            <div class="nav-icon">🏠</div>
+            <span class="nav-text">홈</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('products')">
+            <div class="nav-icon">💊</div>
+            <span class="nav-text">제품보기</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('ai-recommend')">
+            <div class="nav-icon">✅</div>
+            <span class="nav-text">AI 추천</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('blog')">
+            <div class="nav-icon">📖</div>
+            <span class="nav-text">블로그</span>
+        </div>
+        <div class="nav-item" onclick="navigateTo('brand')">
+            <div class="nav-icon">🔵</div>
+            <span class="nav-text">브랜드</span>
+        </div>
+    </nav>
+    
+    <script src="script.js"></script>
+</body>
+</html>
